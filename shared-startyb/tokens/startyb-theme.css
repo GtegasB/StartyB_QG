@@ -1,0 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rubik:wght@500;600;700&display=swap");
+
+:root {
+  --startyb-red: #d90404;
+  --startyb-red-deep: #b10303;
+  --startyb-red-soft: #fff1f1;
+
+  --startyb-black: #111216;
+  --startyb-graphite: #1d2027;
+  --startyb-white: #ffffff;
+  --startyb-gray-900: #20242b;
+  --startyb-gray-700: #5d6673;
+  --startyb-gray-500: #8b93a1;
+  --startyb-gray-200: #d8dde5;
+  --startyb-gray-100: #f4f6f8;
+
+  --startyb-font-heading: "Rubik", sans-serif;
+  --startyb-font-body: "Inter", sans-serif;
+
+  --startyb-radius-lg: 24px;
+  --startyb-radius-md: 16px;
+  --startyb-radius-sm: 12px;
+
+  --startyb-shadow-soft: 0 18px 42px rgba(17, 18, 22, 0.08);
+  --startyb-shadow-card: 0 12px 28px rgba(17, 18, 22, 0.06);
+}
